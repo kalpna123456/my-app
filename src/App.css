@@ -1,0 +1,84 @@
+.App {
+  text-align: center;
+}
+
+
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+.App-header h1{
+  color: palevioletred;
+}
+.App-head{
+  display: flex;align-items: center;justify-content: space-between;padding: 0px 50px;
+}
+.App-logo{
+  color: blue;font-weight: 900;
+}
+.App-navbar a{
+  margin: 30px;text-decoration: none;color: burlywood;font-weight: 400;
+}
+.App-navbar a:hover{
+   color: red;
+}
+.App-navbar a::before{
+  color: chocolate;
+}
+.App-navbar a::after{
+  color: chartreuse;
+}
+.App-login{
+  padding:15px 15px;background-color: transparent;border: 2px solid burlywood;border-radius: 40px;
+}
+.App-login a{
+  text-decoration: none;
+}
+.App-login a:hover{
+  color: red;
+}
+
+/* .contact-form {
+  width: 300px;
+  margin: 40px auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 8px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+} */
+.App-contact{
+  width: 300px;
+  margin: 40px auto;
+}
+.App-contact input,
+.App-contact textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 2px;
+}
+.btn {
+    padding: 15px 20px;
+    border-radius: 20px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+} 
